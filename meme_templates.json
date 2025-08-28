@@ -1,0 +1,77 @@
+{
+  "templates": [
+    {
+      "id": "drake",
+      "name": "Drake",
+      "image": "https://i.imgflip.com/30b1gx.jpg",
+      "positions": {
+        "top": [350, 140],
+        "bottom": [350, 410]
+      }
+    },
+    {
+      "id": "distracted",
+      "name": "Distracted Boyfriend",
+      "image": "https://i.imgflip.com/1ur9b0.jpg",
+      "positions": {
+        "top": [400, 100],
+        "bottom": [400, 320]
+      }
+    },
+    {
+      "id": "woman_cat",
+      "name": "Woman Yelling at Cat",
+      "image": "https://i.imgflip.com/345v97.jpg",
+      "positions": {
+        "top": [400, 100],
+        "bottom": [400, 300]
+      }
+    },
+    {
+      "id": "mocking",
+      "name": "Mocking SpongeBob",
+      "image": "https://i.imgflip.com/1otk96.jpg",
+      "positions": {
+        "top": [250, 50],
+        "bottom": [250, 350]
+      }
+    },
+    {
+      "id": "expanding",
+      "name": "Expanding Brain",
+      "image": "https://i.imgflip.com/1jwhww.jpg",
+      "positions": {
+        "top": [200, 50],
+        "bottom": [200, 450]
+      }
+    },
+    {
+      "id": "change_my_mind",
+      "name": "Change My Mind",
+      "image": "https://i.imgflip.com/24y43o.jpg",
+      "positions": {
+        "top": [300, 250],
+        "bottom": [300, 350]
+      }
+    },
+    {
+      "id": "two_buttons",
+      "name": "Two Buttons",
+      "image": "https://i.imgflip.com/1g8my4.jpg",
+      "positions": {
+        "top": [200, 100],
+        "bottom": [200, 300]
+      }
+    },
+    {
+      "id": "this_is_fine",
+      "name": "This is Fine",
+      "image": "https://i.imgflip.com/26am.jpg",
+      "positions": {
+        "top": [200, 50],
+        "bottom": [200, 250]
+      }
+    }
+  ],
+  "lastUpdated": "2024-01-01T00:00:00Z"
+}
